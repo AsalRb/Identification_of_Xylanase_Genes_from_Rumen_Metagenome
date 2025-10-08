@@ -56,6 +56,7 @@ Project2/
 
 ### Part 3 – Conserved Region Modeling and Filtering
 
+* Performed **multiple sequence alignment (MSA)** using **Clustal Omega** to identify conserved motifs within candidate xylanase sequences. 
 * Build models for conserved regions of a chosen xylanase subfamily.
 
   * **Methods:** PSSM, HMM, or regular expressions.
